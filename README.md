@@ -1,4 +1,5 @@
-# 🎨 Image to HTML/CSS Converter
+# 🎨 Canva Template Agent
+<img width="512" height="512" alt="Canva Agent Template" src="https://github.com/user-attachments/assets/9bc5856e-bb5b-4faf-a4ba-a20febe7b3f8" />
 
 This project is a web application that converts a visual design mockup, screenshot, or wireframe into functional HTML and CSS code. It leverages Google's Gemini API to analyze the input image and generate the corresponding front-end code. Users can also upload their own images to replace placeholders in the generated template, allowing for quick and dynamic prototyping. The application is built with Python and features an interactive web interface powered by Gradio.
 
